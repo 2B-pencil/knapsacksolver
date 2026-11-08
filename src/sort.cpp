@@ -1,6 +1,7 @@
 #include "knapsacksolver/sort.hpp"
 
 #include "knapsacksolver/upper_bound.hpp"
+#include <numeric>
 
 using namespace knapsacksolver;
 

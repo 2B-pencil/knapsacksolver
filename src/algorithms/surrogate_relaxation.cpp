@@ -5,6 +5,7 @@
 #include "knapsacksolver/algorithms/dynamic_programming_primal_dual.hpp"
 
 #include <stdlib.h>
+#include <numeric>
 
 using namespace knapsacksolver;
 
